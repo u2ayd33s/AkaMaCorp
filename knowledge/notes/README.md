@@ -27,3 +27,4 @@ tags: [knowledge, readme]
 | ファイル | 種別 | 内容 |
 |---------|------|------|
 | [[AI生成デザインの「没個性化」問題と脱却ガイド]] | 💡insight | AI デザインの画一化を避けるためのガイド |
+| [web-design-skills-guide.html](web-design-skills-guide.html) | 📖how-to | Webデザイン系スキル6種（Taste Skill・Impeccable・GSAP・Playwright CLI・transitions.dev・designlang）の導入記録と使い方（2026-11-30） |

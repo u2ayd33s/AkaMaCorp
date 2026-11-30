@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Webデザイン系スキル 導入記録と使い方</title>
+<style>
+  :root{
+    --bg:#f4f6f8; --card:#fff; --ink:#243247; --muted:#536579; --line:#dce3e9;
+    --brand:#087b76; --brand-soft:#e3efef; --code-bg:#142b43; --code-ink:#e8f4ff;
+    --warn-bg:#fff7e6; --warn-line:#f0c36d; --warn-ink:#8a5a00;
+    --info-bg:#eaf3fb; --info-line:#a9cdec; --info-ink:#0b5a8a;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0f1720; --card:#17222e; --ink:#e3ebf3; --muted:#9db0c3; --line:#2a3a4a;
+      --brand:#4fd1c5; --brand-soft:#173436; --code-bg:#0a121b; --code-ink:#e8f4ff;
+      --warn-bg:#2b2410; --warn-line:#6b5a1f; --warn-ink:#f0d48a;
+      --info-bg:#112a3d; --info-line:#2b5b80; --info-ink:#a9d4f5;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,"Hiragino Sans","Yu Gothic UI",sans-serif}
+  main{max-width:960px;margin:auto;padding:24px 16px 64px}
+  header{background:var(--code-bg);color:#fff;padding:32px;border-radius:16px}
+  header small{color:#a5eee5}
+  h1{margin:.3em 0;line-height:1.4;font-size:1.6rem}
+  h2{margin-top:44px;border-bottom:2px solid var(--brand);padding-bottom:6px;font-size:1.25rem}
+  h3{margin:0 0 4px;font-size:1.1rem}
+  article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:14px 0}
+  a{color:var(--brand)} header a{color:#a5eee5}
+  code{background:var(--brand-soft);padding:1px 6px;border-radius:4px;font-size:.92em;overflow-wrap:anywhere}
+  pre{background:var(--code-bg);color:var(--code-ink);padding:14px 16px;border-radius:8px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}
+  pre code{background:none;padding:0;color:inherit}
+  .meta{color:var(--muted);font-size:.9rem}
+  .scroll{overflow:auto}
+  table{border-collapse:collapse;width:100%;background:var(--card);font-size:.95rem}
+  th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{background:var(--brand-soft)}
+  .note{border:1px solid var(--info-line);background:var(--info-bg);color:var(--info-ink);padding:12px 16px;border-radius:8px;margin:12px 0}
+  .warn{border:1px solid var(--warn-line);background:var(--warn-bg);color:var(--warn-ink);padding:12px 16px;border-radius:8px;margin:12px 0}
+  nav a{display:inline-block;margin:6px 14px 0 0}
+  .tag{display:inline-block;background:var(--brand-soft);border-radius:999px;padding:0 10px;font-size:.8rem;margin-right:6px}
+  @media print{body{background:#fff}article{break-inside:avoid}nav{display:none}}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <small>KNOWLEDGE / NOTES / デザイン</small>
+  <h1>Webデザイン系スキル 導入記録と使い方</h1>
+  <p>Claude Code に入れた6ツール（Taste Skill・Impeccable・GSAP Skills・Playwright CLI・transitions.dev・designlang）の導入状況・使い方・注意点。</p>
+  <p class="meta" style="color:#c3d3e2">導入日：2026-11-30 ／ 元記事：<a href="https://pathionai.com/guide/7-web-design-skills-for-claude-code/">Pathion AI — 7 Web Design Skills for Claude Code</a></p>
+</header>
+
+<nav>
+  <a href="#status">導入状況</a><a href="#pick">どれを使うか</a><a href="#tools">各ツールの使い方</a>
+  <a href="#flow">制作フロー例</a><a href="#caution">注意点・設定</a><a href="#ops">更新・削除</a>
+</nav>
+
+<h2 id="status">01 / 導入状況</h2>
+<div class="scroll"><table>
+<thead><tr><th>ツール</th><th>種別</th><th>入っている場所</th><th>ライセンス</th></tr></thead>
+<tbody>
+<tr><td>Taste Skill</td><td>プラグイン</td><td><code>taste-skill@taste-skill</code>（ユーザー全体）</td><td>MIT</td></tr>
+<tr><td>designlang</td><td>プラグイン</td><td><code>designlang@designlang</code>（ユーザー全体）</td><td>MIT</td></tr>
+<tr><td>Impeccable v4.12.0</td><td>スキル＋エージェント＋フック</td><td><code>~/.claude/skills/impeccable</code>、<code>~/.claude/agents/impeccable-*</code>、エンジン <code>~/.impeccable/bin/</code></td><td>Apache-2.0</td></tr>
+<tr><td>GSAP Skills</td><td>スキル 8つ</td><td><code>~/.claude/skills/gsap-*</code></td><td>MIT</td></tr>
+<tr><td>transitions.dev</td><td>スキル 3つ</td><td><code>~/.claude/skills/transitions-*</code></td><td>個人・商用利用可（ライブラリ自体の再配布不可）</td></tr>
+<tr><td>Playwright CLI</td><td>npm グローバル＋スキル</td><td><code>playwright-cli</code> コマンド、<code>~/.claude/skills/playwright-cli</code></td><td>Apache-2.0</td></tr>
+</tbody></table></div>
+<div class="note"><b>React Bits は未導入。</b>スキルではなく、React プロジェクトごとにコンポーネントを追加する方式（shadcn のレジストリ設定が前提）。必要になったら対象プロジェクトで <code>npx shadcn@latest add @react-bits/SplitText-TS-TW</code> のように追加する。</div>
+<p class="meta">導入後は Claude Code（VS Code）を再起動すると反映される。</p>
+
+<h2 id="pick">02 / 目的別：どれを使うか</h2>
+<div class="scroll"><table>
+<thead><tr><th>やりたいこと</th><th>使うもの</th></tr></thead>
+<tbody>
+<tr><td>新しいLP・会社サイトを「AIっぽくない」品質で作る</td><td>Taste Skill（自動発動）／Impeccable</td></tr>
+<tr><td>既存ページの UI/UX を点検・改善する</td><td>Impeccable の <code>critique</code>・<code>audit</code>・<code>polish</code></td></tr>
+<tr><td>参考サイトの配色・フォント・余白を抜き出す</td><td>designlang（<code>/extract &lt;URL&gt;</code>）</td></tr>
+<tr><td>自分のサイトが「AI量産っぽい」か採点する</td><td><code>npx designlang slop &lt;URL&gt;</code></td></tr>
+<tr><td>スクロール連動・パララックス・タイムライン演出</td><td>GSAP Skills（自動発動）</td></tr>
+<tr><td>モーダル・ドロップダウン・タブなど細かい動き</td><td>transitions.dev</td></tr>
+<tr><td>実ブラウザで表示確認・スクリーンショット</td><td>Playwright CLI（Impeccable の <code>shot</code> も可）</td></tr>
+</tbody></table></div>
+
+<h2 id="tools">03 / 各ツールの使い方</h2>
+
+<article>
+  <h3>Taste Skill <span class="tag">デザイン品質</span></h3>
+  <p class="meta">スキル名：<code>design-taste-frontend</code>（v2.5）</p>
+  <p>「AI量産っぽい」サイトを避け、実在企業が出すような LP・コーポレートサイトを作るためのスキル。平易なコピー、1画面1セクション、実写・実UIの使用、ヒーロー演出、控えめなマイクロインタラクションを方針とし、ブラウザ上のチェッカーと仕上げゲートで検証する。</p>
+  <ul>
+    <li><b>使い方</b>：LP・会社・製品・SaaS 等のサイトを「作る／デザインする／リデザインする」と頼むと自動で発動する。「テンプレっぽい」「AIが作った感じ」と指摘したときも対象。</li>
+    <li><b>対応</b>：静的 HTML/CSS、既存の React・Next.js・Vue・Svelte・Astro・Tailwind プロジェクト。</li>
+    <li><b>例</b>：「アーティサンのAXサービス紹介LPを Taste Skill の方針で作って」</li>
+  </ul>
+  <div class="warn">このスキルには <b>Stop フック</b>（<code>gate.mjs</code>）が付いており、スキル発動中は応答の終了時に仕上げチェックが走る（タイムアウト600秒）。作業が長引く場合はこのゲートが原因のことがある。</div>
+</article>
+
+<article>
+  <h3>Impeccable <span class="tag">設計・批評・仕上げ</span></h3>
+  <p class="meta">スキル名：<code>impeccable</code>（<code>/impeccable &lt;コマンド&gt; [対象]</code>）</p>
+  <p>デザインの新規作成から批評・監査・仕上げまでを担当する。最初にプロジェクトへ <code>PRODUCT.md</code>（プロダクト情報）と <code>DESIGN.md</code>（デザインシステム）を作り、以後の判断の土台にする。</p>
+  <p><b>最初の1回（プロジェクトごと）</b></p>
+<pre><code>/impeccable init        # PRODUCT.md を作成（誰の何のサイトか）
+/impeccable document    # 既存コードから DESIGN.md を生成</code></pre>
+  <p><b>主なコマンド</b></p>
+  <div class="scroll"><table>
+  <thead><tr><th>分類</th><th>コマンド</th><th>内容</th></tr></thead>
+  <tbody>
+  <tr><td>作る</td><td><code>shape</code> / <code>extract</code></td><td>コード前にUX/UIを設計／トークン・部品をデザインシステムへ抽出</td></tr>
+  <tr><td>評価</td><td><code>critique</code> / <code>audit</code></td><td>UX批評（ヒューリスティック採点）／技術チェック（a11y・性能・レスポンシブ）</td></tr>
+  <tr><td>仕上げ</td><td><code>polish</code> / <code>bolder</code> / <code>quieter</code> / <code>distill</code> / <code>harden</code> / <code>onboard</code></td><td>公開前の最終調整／強める／抑える／削ぎ落とす／エラー・多言語対応／初回体験</td></tr>
+  <tr><td>強化</td><td><code>animate</code> / <code>colorize</code> / <code>typeset</code> / <code>layout</code> / <code>delight</code> / <code>overdrive</code></td><td>動き／配色／タイポ／余白と階層／遊び心／限界突破</td></tr>
+  <tr><td>修正</td><td><code>clarify</code> / <code>adapt</code> / <code>optimize</code></td><td>UXコピー改善／端末別対応／UI性能改善</td></tr>
+  <tr><td>反復</td><td><code>live</code> / <code>generate</code></td><td>ブラウザ上で要素を選んでバリエーションを比較</td></tr>
+  </tbody></table></div>
+  <p><b>例</b></p>
+<pre><code>/impeccable critique トップページ
+/impeccable audit   採用ページ
+/impeccable polish  公開前のLP
+/impeccable          # 引数なしで状況に応じたメニューを表示（自動実行はしない）</code></pre>
+  <p><b>CLI（ターミナル）</b>：<code>npx impeccable detect &lt;ファイル/フォルダ/URL&gt;</code> でUIのアンチパターンを検出、<code>npx impeccable check</code> / <code>update</code> で更新確認・更新。</p>
+  <div class="warn">導入時に <code>~/.claude/settings.json</code> へフックが追加され、<code>~/.claude/agents</code> にレビュー用エージェント5つ（asset-producer・documenter・finish-reviewer・manual-edit-applier・motion-reviewer）が入っている。テレメトリーは<b>オフ</b>、更新確認も止めてある（§05 参照）。</div>
+</article>
+
+<article>
+  <h3>designlang <span class="tag">デザイン抽出・採点</span></h3>
+  <p class="meta">スラッシュコマンド：<code>/extract</code> ほか（プラグイン名付きの <code>/designlang:extract</code> でも呼べる）</p>
+  <p>ヘッドレスブラウザで URL を開き、配色・フォント・余白・動きなどのデザインシステムをDOMから読み取る。アカウント・APIキーは不要（Node 20 以上）。</p>
+<pre><code>/extract https://stripe.com               # トークン・Tailwind・shadcn・Figma変数・DESIGN.md を出力
+npx designlang slop https://自社サイト     # 「AI量産っぽさ」を0〜100で採点（高いほど汎用的）
+npx designlang verify-ui localhost:3000 --brand DESIGN.md   # 390/768/1280px とダークモードでブランド適合を確認
+npx designlang grade https://stripe.com --badge             # 通信簿HTML＋バッジSVG
+npx designlang brand &lt;URL&gt;                   # ブランドガイドライン冊子（HTML・印刷向け）
+npx designlang theme-swap &lt;URL&gt; --primary "#087b76"    # 参考サイトの配色を自社カラーに置換
+npx designlang remix &lt;URL&gt; --as swiss        # brutalist/swiss/art-deco/cyberpunk/soft-ui/editorial に再解釈
+npx designlang studio                        # ローカルのトークン編集画面</code></pre>
+  <p>そのほかのコマンド：<code>site</code>（サイト全体で1つの体系を合成）、<code>dna</code>（デザイン空間での位置づけ）、<code>pair</code>（2サイトの融合）、<code>battle</code>（2サイトの比較）、<code>fidelity</code>（クローンの再現度採点）、<code>pack</code>（全出力を1フォルダに束ねる）。</p>
+  <div class="note">出力は実行したフォルダ（既定 <code>design-extract-output</code> など）に作られる。参考サイトの抽出は<b>配色・余白などの設計の参考</b>に留め、ロゴ・画像・文言・フォントを流用しないこと。</div>
+</article>
+
+<article>
+  <h3>GSAP Skills <span class="tag">アニメーション</span></h3>
+  <p class="meta">8スキル：<code>gsap-core</code> / <code>gsap-timeline</code> / <code>gsap-scrolltrigger</code> / <code>gsap-plugins</code> / <code>gsap-react</code> / <code>gsap-frameworks</code> / <code>gsap-performance</code> / <code>gsap-utils</code></p>
+  <p>GSAP（GreenSock）の公式スキル。正しい API の使い方・ベストプラクティスを Claude に教える。アニメーション関連の依頼で自動発動する。</p>
+  <ul>
+    <li><b>core</b>：<code>gsap.to/from/fromTo</code>、イージング、<code>gsap.matchMedia()</code>（レスポンシブ・<code>prefers-reduced-motion</code>）</li>
+    <li><b>timeline</b>：複数アニメーションの順序づけ</li>
+    <li><b>scrolltrigger</b>：スクロール連動、ピン留め、scrub、パララックス</li>
+    <li><b>plugins</b>：Flip、Draggable、SplitText、ScrollSmoother 等</li>
+    <li><b>react / frameworks</b>：React は <code>useGSAP</code>、Vue・Svelte はライフサイクルとクリーンアップ</li>
+    <li><b>performance</b>：transform 優先、レイアウトスラッシング回避</li>
+  </ul>
+  <p><b>例</b>：「ヒーローをスクロールで段階的に表示したい。GSAP の ScrollTrigger で」</p>
+  <div class="warn">スキルは「使い方の知識」だけで、<b>GSAP 本体は別途必要</b>。プロジェクトで <code>npm install gsap</code>、または CDN で読み込む。WordPress・SharePoint ScriptLoader では CDN の許可（CSP）も確認する。</div>
+</article>
+
+<article>
+  <h3>transitions.dev <span class="tag">UIモーション</span></h3>
+  <p class="meta">3スキル：<code>transitions-dev</code> / <code>transitions-polish</code> / <code>transitions-ui-generation</code></p>
+  <ul>
+    <li><b>transitions-dev</b>：コピペで使える CSS トランジション36種（カードのリサイズ、数字のポップイン、通知バッジ、ドロップダウン、モーダル、パネル表示、ページ横スライド、アイコン切替、成功チェック、エラー時のシェイク、スケルトン→本表示、シマー文字、スライドするタブ、ツールチップ、カードのチルト 等）。<code>t-*</code> の名前空間と CSS 変数で、フレームワーク不要。</li>
+    <li><b>transitions-polish</b>：既存のモーションを、時間・距離・スケール・ぼかし・イージングの共通スケールに合わせて調整・監査する。</li>
+    <li><b>transitions-ui-generation</b>：UI生成時にモーションを組み込む。</li>
+  </ul>
+  <p><b>例</b>：「このモーダルをなめらかに開閉して」「アニメーションのタイミングを整えて（polish）」</p>
+  <div class="note">個人・商用で利用可。ただしライブラリ自体の再配布は不可（社内の成果物に組み込むのは可）。</div>
+</article>
+
+<article>
+  <h3>Playwright CLI <span class="tag">ブラウザ検証</span></h3>
+  <p class="meta">コマンド：<code>playwright-cli</code>／スキル：<code>playwright-cli</code></p>
+  <p>実ブラウザ（Chrome を検出済み）を操作して、表示確認・スクリーンショット・動作検証をする。</p>
+<pre><code>playwright-cli open https://example.com/   # ブラウザを開いて移動
+playwright-cli snapshot                    # ページ構造（要素refつき）を取得
+playwright-cli click e15                   # refで要素をクリック
+playwright-cli fill e5 "text" --submit     # 入力して送信
+playwright-cli find "ログイン"              # スナップショット内を検索
+playwright-cli screenshot                  # スクショ
+playwright-cli close</code></pre>
+  <p>通常は Claude に「ページを開いてスマホ幅で崩れていないか確認して」と頼めばスキルが使われる。</p>
+  <div class="note">この環境にはすでに Playwright MCP もある。ログインが必要な画面や既存セッションの操作はMCP、軽い表示確認やスクショは CLI など、使い分けてよい。</div>
+</article>
+
+<h2 id="flow">04 / 制作フロー例（LP・Webページ）</h2>
+<article>
+<ol>
+  <li><b>参考を分析</b>：designlang で参考サイトのトークンを抽出（<code>/extract</code>）。</li>
+  <li><b>設計</b>：Impeccable <code>init</code> → <code>shape</code>。Taste Skill の方針でサイトの骨格を決める。</li>
+  <li><b>実装</b>：Claude Code で HTML/CSS/JS（または WordPress テーマ・SPFx）を作る。</li>
+  <li><b>動き</b>：GSAP（スクロール演出）＋transitions.dev（UIの細かな動き）。</li>
+  <li><b>検証</b>：Playwright CLI で 390 / 768 / 1280px を確認 → Impeccable <code>critique</code>・<code>audit</code>・<code>polish</code>。</li>
+  <li><b>採点</b>：<code>npx designlang slop &lt;URL&gt;</code> で「AI量産っぽさ」を確認。</li>
+</ol>
+<p class="meta">ツールが多いと方針がぶつかるため、まず Taste Skill ＋ Impeccable ＋ Playwright の3つで回し、演出が必要になったら GSAP・transitions.dev を足すのがおすすめ。</p>
+</article>
+
+<h2 id="caution">05 / 注意点・設定</h2>
+<article>
+<ul>
+  <li><b>Impeccable のテレメトリーはオフ</b>：<code>~/.impeccable/config.json</code> に <code>"telemetry": false</code>。デザイン案の取得（roll）と画像のプレビュー取得は機能に必要なため残る。
+    <ul><li>確認：<code>npx impeccable telemetry status</code></li></ul></li>
+  <li><b>Impeccable の更新確認も停止</b>：ユーザー環境変数 <code>IMPECCABLE_NO_UPDATE_CHECK=1</code>。新版は通知されないので、更新は手動で <code>npx impeccable update</code>。
+    <ul><li>解除（PowerShell）：<code>[Environment]::SetEnvironmentVariable('IMPECCABLE_NO_UPDATE_CHECK',$null,'User')</code></li></ul></li>
+  <li><b>Impeccable にサインインしない</b>：<code>impeccable login</code> をすると、設定した範囲で検査結果・DESIGN.md・批評レポート・スクリーンショット等がアカウントへアップロードされる。サインインしなければプロジェクトの情報は送られない（公式プライバシーポリシー 2026-11-27 版）。</li>
+  <li><b>Node.js のバージョン</b>：この環境は Node 20.15.1。<code>npx skills add</code> は Node 22.20 以上が必要で動かないため、GSAP・transitions.dev は手動配置した。今後 <code>npx skills add</code> を使うなら Node 22 以上へ更新する。</li>
+  <li><b>designlang / Playwright の通信</b>：対象URLへアクセスする（ヘッドレスブラウザ）。社内・非公開URLを外部に出さないよう、対象を確認してから実行する。</li>
+  <li><b>SharePoint 標準JSON</b>：任意の JS・CSS は実行できない。ScriptLoader または SPFx で実装する場合に使う（ScriptLoader の JS/CSS は詳細コメントを付ける運用）。</li>
+  <li><b>SPFx</b>：React のバージョンや依存関係（GSAP 等）を確認してから追加する。</li>
+  <li>導入した外部コード（プラグイン・フック・エージェント）は第三者製。更新時はライセンス・フック内容を確認する。</li>
+</ul>
+</article>
+
+<h2 id="ops">06 / 更新・削除</h2>
+<article>
+<div class="scroll"><table>
+<thead><tr><th>ツール</th><th>更新</th><th>削除</th></tr></thead>
+<tbody>
+<tr><td>Taste Skill / designlang</td><td><code>claude plugin update &lt;name&gt;@&lt;marketplace&gt;</code></td><td><code>claude plugin uninstall &lt;name&gt;@&lt;marketplace&gt;</code></td></tr>
+<tr><td>Impeccable</td><td><code>npx impeccable update</code></td><td><code>~/.claude/skills/impeccable</code>、<code>~/.claude/agents/impeccable-*</code>、<code>~/.claude/settings.json</code> のフック、<code>~/.impeccable</code> を削除</td></tr>
+<tr><td>GSAP / transitions</td><td>リポジトリを再取得して上書き（<a href="https://github.com/greensock/gsap-skills">gsap-skills</a>、<a href="https://github.com/Jakubantalik/transitions.dev">transitions.dev</a>）</td><td><code>~/.claude/skills/gsap-*</code>、<code>~/.claude/skills/transitions-*</code> を削除</td></tr>
+<tr><td>Playwright CLI</td><td><code>npm install -g @playwright/cli@latest</code></td><td><code>npm uninstall -g @playwright/cli</code>、<code>~/.claude/skills/playwright-cli</code> を削除</td></tr>
+</tbody></table></div>
+</article>
+
+<h2>参考リンク</h2>
+<ul>
+  <li><a href="https://tasteskill.dev/">Taste Skill</a>（<a href="https://github.com/Leonxlnx/taste-skill">GitHub</a>）</li>
+  <li><a href="https://impeccable.style/">Impeccable</a>（<a href="https://impeccable.style/privacy">プライバシーポリシー</a>）</li>
+  <li><a href="https://designlang.app/">designlang</a>（<a href="https://github.com/Manavarya09/design-extract">GitHub</a>）</li>
+  <li><a href="https://github.com/greensock/gsap-skills">GSAP Skills</a></li>
+  <li><a href="https://transitions.dev/">transitions.dev</a></li>
+  <li><a href="https://github.com/microsoft/playwright-cli">Playwright CLI</a></li>
+  <li><a href="https://reactbits.dev/">React Bits</a>（未導入）</li>
+</ul>
+<p class="meta">関連ナレッジ：AI生成デザインの「没個性化」問題と脱却ガイド（同じ notes フォルダ）</p>
+
+</main>
+</body>
+</html>
