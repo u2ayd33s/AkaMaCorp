@@ -1,9 +1,26 @@
 ---
 name: spfx-component
-description: SPFx Web パーツ・拡張機能のコンポーネント実装（React / Fluent UI v9 / PnPjs）を支援するスキル。Web パーツ、Application Customizer、Field Customizer、ListView Command Set の実装パターンを提供する。
+description: SPFx (SharePoint Framework) の Web パーツ・拡張機能のコンポーネント実装（React / Fluent UI v9 / PnPjs v3）を支援するスキル。"SPFx", "web パーツ", "SharePoint コンポーネント", "拡張機能", "Application Customizer", "Field Customizer", "Command Set" などのキーワードが出たら使用する。実装パターン、プロパティパネル設計、ビルド・デプロイの流れをカバーする。
 ---
 
 # SPFx コンポーネント実装
+
+SPFx Web パーツ・拡張機能の設計から実装までを支援します。
+雛形生成は `spfx-scaffold`、デプロイは `spfx-deploy`、テストは `spfx-test` を使う。
+
+## 対応範囲
+
+- **Web パーツ**: React（Fluent UI v9）
+- **拡張機能**: Application Customizer, Field Customizer, ListView Command Set
+- **プロパティパネル**: テキスト、ドロップダウン、トグル等のコントロール
+- **データ取得**: PnPjs v3 / SharePoint REST API / Microsoft Graph
+
+## 作業フロー
+
+1. **要件確認**: Web パーツか拡張機能か / フレームワーク（React 推奨）/ 必要なプロパティ・データソース / 対象の SharePoint（Online / 2019 / 2016）
+2. **スキャフォールド**: `yo @microsoft/sharepoint`（詳細は `spfx-scaffold`）
+3. **コンポーネント実装**: 下記のパターンを使う
+4. **ビルド・デプロイ**: `gulp bundle --ship` → `gulp package-solution --ship` で .sppkg を作り、App Catalog へアップロード（詳細は `spfx-deploy`）
 
 ## Web パーツ（React + Fluent UI v9）
 
@@ -84,8 +101,10 @@ protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
 
 - Fluent UI v9（`@fluentui/react-components`）を使用（v8 は非推奨）
 - PnPjs v3 でデータ取得（REST 直書きより型安全）
+- すべてのプロパティに TypeScript 型を定義する
 - `context.pageContext` からテナント情報を取得（ハードコード禁止）
 - すべての非同期処理に try/catch を入れる
 
 ## 更新履歴
 - v1.0: 初版作成
+- v1.1: 05_sharepoint 版と 06_SPFx 版を統合（新しい 06 版に作業フローを追加）
