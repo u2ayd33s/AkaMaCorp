@@ -72,4 +72,4 @@ Connect-PnPOnline -Url https://<テナント>.sharepoint.com/sites/<サイト> `
 
 - [[spfx-debug-local]]
 - 05_sharepoint エージェント: `agents/05_sharepoint/CLAUDE.md`
-- 06_SPFx エージェント: `agents/06_SPFx/CLAUDE.md`
+- 06_SPFx エージェント: `SPFx/CLAUDE.md`（SPFx リポジトリ）

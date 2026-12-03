@@ -21,7 +21,7 @@ AkaMaCorp/
 | 03 | obsidian | Vault・ナレッジ管理 |
 | 04 | designer | Web UI/UX・Figma（Awwwards / Apple HIG / Material 3 を基準） |
 | 05 | sharepoint | SharePoint・ScriptLoader・REST API・Power Automate |
-| 06 | spfx | SPFx Web パーツ・拡張機能 |
+| 06 | spfx | （SPFx リポジトリへ移動） |
 | 07 | frontend | HTML/CSS/JS・アクセシビリティ・QA |
 | 08 | discrepancy-check | Excel/Figma 差分チェック |
 | 09 | wordpress | WordPress テーマ・プラグイン |
