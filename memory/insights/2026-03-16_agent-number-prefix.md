@@ -3,8 +3,8 @@ date: 2026-03-16
 type: 💡インサイト
 title: 番号プレフィックスによるエージェント順序の明確化
 tags: [💡インサイト, agent-design]
-status: 保留中
-crystallization-target: エージェント追加ガイドライン
+status: 結晶化済み
+crystallization-target: 01_secretary 廃止後も 04_designer 以降の番号付きフォルダ運用として定着（agents/index.md）
 ---
 
 ## 気づき

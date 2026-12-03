@@ -3,8 +3,8 @@ date: 2026-03-16
 type: 💡インサイト
 title: スキルの参照ファイル分離パターン
 tags: [💡インサイト, skill-design]
-status: 保留中
-crystallization-target: スキル設計ガイドライン
+status: 結晶化済み
+crystallization-target: xsp-script-loader の references/ 分離として実装済み
 ---
 
 ## 気づき
