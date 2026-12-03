@@ -102,18 +102,15 @@ decision-count: 0
 | `obsidian:json-canvas` | `.canvas` ファイルでマインドマップ・フロー図を作成 | THINK/BUILD |
 | `obsidian:defuddle` | Webページをクリーンなmarkdownに変換してVaultへ保存 | THINK |
 
-## セッション終了時ルーティン
+## セッション終了時（必要なときだけ）
 
-作業終了時には必ず実施する:
+日報は必須ではない。残す価値のある判断・ハマりどころ・再利用できる手順があったときだけ記録する。
 
-1. `obsidian daily:read` で今日のデイリーノートを確認
-2. 記録すべき [決断] / [インサイト] / [エラー] をリストアップ
-3. `obsidian daily:append` または直接ファイル編集で追記
-4. フロントマターのカウンター（`insight-count`等）を更新
-5. 重要度が高いものは `memory/insights/` or `memory/errors/` に個別ファイルも作成
-6. obsidian-git の Auto Push により15分以内に自動でGitHubへ同期
+1. 1件の知見は `memory/insights/` か `memory/errors/` に個別ファイルで作る
+2. 案件の手順・仕様・エラー集は `knowledge/<プロジェクト>/` に追記する
+3. まとまった作業記録が要るときだけ `memory/daily/YYYY-MM-DD.md` に追記する（テンプレートは `memory/templates/daily.md`）
 
-> ナレッジは揮発しやすい。セッション終了時の記録が次回セッションのコンテキストになる。
+Obsidian は閲覧用。GitHub への反映は作業ブランチ → PR で行う（Obsidian からの自動 push はしない）。
 
 ## 他エージェントとの連携
 
