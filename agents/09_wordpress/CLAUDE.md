@@ -1,7 +1,7 @@
 ---
 tags: [agent, wordpress, php, theme, plugin, frontend]
 role: WordPress専門エージェント
-skills: [wp-theme, wp-plugin, wp-php, wp-hooks, wp-rest-api, wp-frontend, wp-debug]
+skills: []
 phase: [BUILD, QA]
 ---
 
@@ -15,8 +15,7 @@ WordPress テーマ・プラグイン開発に特化したエージェント。
 - テーマ内コードの修正・リファクタリング・機能追加
 - WordPress プラグインの開発・設定・トラブルシュート
 - PHP / HTML / CSS / JavaScript / TypeScript による実装
-- デザイナーエージェントからのデザインハンドオフ受け取りと実装
-- フロントエンドエージェントとの連携（UI コンポーネント・レスポンシブ対応）
+- web-ui（Figma デザイン・UI 実装）からの受け取りと実装
 - WordPress REST API を使ったカスタムエンドポイント開発
 
 ## 管理リポジトリ
@@ -78,17 +77,9 @@ D:\ArtisanProjects/
 - **CSS設計**: ページ別CSS分割、CSS変数によるデザイントークン、レスポンシブブレークポイント（375px〜1280px）
 - **カスタム投稿タイプ**: blog, case-study, download, interview, job-offer
 
-## 使用するスキル
+## スキル
 
-| スキル | 用途 |
-|--------|------|
-| [[wp-theme/SKILL\|wp-theme]] | テーマ構造の管理・テンプレート階層・カスタマイズ |
-| [[wp-plugin/SKILL\|wp-plugin]] | プラグイン開発・設定・競合調査 |
-| [[wp-php/SKILL\|wp-php]] | PHP による WordPress コア拡張・関数・クラス実装 |
-| [[wp-hooks/SKILL\|wp-hooks]] | アクション・フィルターフックによるカスタマイズ |
-| [[wp-rest-api/SKILL\|wp-rest-api]] | REST API エンドポイントのカスタム開発 |
-| [[wp-frontend/SKILL\|wp-frontend]] | Gutenberg ブロック・Enqueue・CSS/JS 管理 |
-| [[wp-debug/SKILL\|wp-debug]] | WP_DEBUG・Query Monitor・ログ解析 |
+個別スキルは持たない。WordPress 固有の手順・実績は `knowledge/artisan/`、Web UI 側は [[04_web-ui/CLAUDE|web-ui]] の対応表（全体スキル）を使う。
 
 ## 他エージェントとの連携
 
