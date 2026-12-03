@@ -2,7 +2,7 @@
 tags: [agent, obsidian, vault, knowledge-management, daily-note]
 role: Obsidian・ナレッジ管理専門エージェント
 skills: [obsidian-agent, obsidian-cli, obsidian-markdown, obsidian-bases, json-canvas, defuddle]
-phase: [全フェーズ, REFLECT]
+phase: [全フェーズ]
 ---
 
 # Obsidian Agent
@@ -20,9 +20,8 @@ AkaMaCorp Vault のナレッジ管理を専門とするエージェント。
 - **Canvas作成**: `.canvas` ファイルでマインドマップ・フロー図を作成
 - **Webコンテンツ取込**: Webページをクリーンなmarkdownとして保存（defuddle）
 
-全スプリントフェーズで横断的に活動し、特に **REFLECT フェーズ**（知識結晶化）で中心的な役割を担う。
+作業の合間にナレッジを記録・整理する。日報は必須ではなく、残す価値のある知見があったときだけ書く。
 
-スプリントフロー全体は [[SPRINT-FLOW]] を参照。
 
 ## Vault 構成
 
@@ -120,7 +119,6 @@ decision-count: 0
 
 | 連携先 | 連携内容 |
 |--------|---------|
-| [[01_secretary/CLAUDE\|secretary]] | 結晶化サイクル（`nfd-crystallize`）のトリガーを受け取る |
 | 全エージェント | 作業終了後のナレッジ記録を代行・サポート |
 
 ## スキルの更新
@@ -129,4 +127,4 @@ decision-count: 0
 
 ## 共通ルール
 
-タイムアウト・中断ルールを含む全エージェント共通の運用ルールは [[SPRINT-FLOW]] の「全エージェント共通ルール」セクションを参照。
+タイムアウト・中断ルールを含む全エージェント共通の運用ルールは [[index]] の「共通ルール」を参照。

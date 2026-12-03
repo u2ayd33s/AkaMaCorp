@@ -22,3 +22,6 @@ credentials.json
 # OS
 .DS_Store
 Thumbs.db
+
+# impeccable ツールのキャッシュ
+.impeccable/
