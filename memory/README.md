@@ -8,8 +8,6 @@ memory/
 ├── insights/         ← 1件1ファイルの気づき（YYYY-MM-DD_タイトル.md）
 ├── errors/           ← 1件1ファイルのエラー（YYYY-MM-DD_タイトル.md）
 ├── daily/            ← 過去の日報（必要なときだけ追加）
-├── crystallization/  ← 過去の結晶化記録（履歴）
-├── settings/         ← グラフ色分けなどの設定メモ
 └── templates/        ← daily / insight / error テンプレート
 ```
 

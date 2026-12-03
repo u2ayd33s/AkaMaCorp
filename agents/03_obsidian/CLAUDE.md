@@ -35,7 +35,6 @@ AkaMaCorp/ （Vault ルート）
 │   ├── daily/             ← デイリーノート（YYYY-MM-DD.md）
 │   ├── insights/          ← 個別INSIGHTファイル
 │   ├── errors/            ← 個別ERRORファイル
-│   ├── crystallization/   ← 結晶化チェックポイント
 │   └── templates/         ← daily / insight / error テンプレート
 └── projects/              ← プロジェクト別ノート
 ```
