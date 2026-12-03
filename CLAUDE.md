@@ -12,13 +12,12 @@ AkaMaCorp は **ナレッジベース（knowledge/）＋領域別の役割メモ
 | # | エージェント | 役割 |
 |---|------------|------|
 | 03 | [[03_obsidian/CLAUDE\|obsidian]] | Obsidian・ナレッジ管理 |
-| 04 | [[04_designer/CLAUDE\|designer]] | Web UI/UX・Figma |
+| 04 | [[04_web-ui/CLAUDE\|web-ui]] | Web UI（デザイン＋フロントエンド）。スキルは全体スキルを使う |
 | 05 | [[05_sharepoint/CLAUDE\|sharepoint]] | SharePoint・ScriptLoader・REST API |
 | 06 | spfx | （SPFx リポジトリの CLAUDE.md と .claude/skills へ移動済み） |
-| 07 | [[07_frontend/CLAUDE\|frontend]] | HTML/CSS/JS・QA |
 | 09 | [[09_wordpress/CLAUDE\|wordpress]] | WordPress テーマ・プラグイン |
 
-（01 秘書・02 レビュワー・08 差分チェックは 2026-12-03 に廃止。運用フロー SPRINT-FLOW も廃止。履歴は git に残る）
+（01 秘書・02 レビュワー・08 差分チェックは廃止、07 frontend は 04 web-ui に統合。いずれも 2026-12-03。運用フロー SPRINT-FLOW も廃止。履歴は git に残る）
 
 ## knowledge/ の使い方
 

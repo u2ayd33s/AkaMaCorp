@@ -2,7 +2,6 @@
 date: 2026-04-24
 tags:
   - agent/sharepoint
-  - agent/frontend
   - type/📚reference
   - project/sharepoint
 ---

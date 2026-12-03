@@ -1,11 +1,11 @@
 ---
 date: 2026-04-24
 tags:
-  - agent/designer
+  - agent/web-ui
   - agent/sharepoint
   - type/📚reference
   - project/sharepoint
-  - project/designer
+  - project/web-ui
 ---
 
 # AI生成デザインの「没個性化」問題と脱却ガイド
@@ -63,7 +63,7 @@ Krebs 氏がデザイナーたちに聞き取った「AI 臭いサイン」を4�
 - **shadcn/ui そのまま**
 - **グラスモーフィズム**(半透明+blur のカード)
 
-> 具体的な回避テクニックは [[design-craft/SKILL|design-craft]] を参照。
+> 具体的な回避テクニックは `impeccable` / `design-taste-frontend` スキルを参照。
 
 ---
 
@@ -100,7 +100,7 @@ Krebs 氏がデザイナーたちに聞き取った「AI 臭いサイン」を4�
 
 ### 4.2 タイポグラフィ
 
-> トークン化・フォント体系の定義は [[brand-guide/SKILL|brand-guide]] を参照。
+> トークン化・フォント体系の定義は `impeccable`（DESIGN.md・トークン）を参照。
 
 避けるべき:
 - Inter / Roboto / Arial / システムフォント
@@ -123,7 +123,7 @@ Krebs 氏がデザイナーたちに聞き取った「AI 臭いサイン」を4�
 
 ### 4.4 レイアウト
 
-> CSS Grid/Flexbox による実装は [[css-layout/SKILL|css-layout]] を参照。
+> CSS Grid/Flexbox による実装は `frontend-design` / `modern-web-guidance` スキルを参照。
 
 脱パターンのための具体策:
 - センタリングヒーロー一辺倒をやめ、**左寄せ・非対称・ダイアゴナル構成**を検討
@@ -249,7 +249,7 @@ ALL-CAPS ラベル, glow, shadcn 既定値
 
 ## 6. チェックリスト — 自分のサイトが slop に該当していないか
 
-> 設計フェーズでの AI 回避基準は [[design-standards/SKILL|design-standards]] も参照。
+> 設計フェーズでの AI 回避基準は `impeccable` / `design-taste-frontend` スキルも参照。
 
 出力後、以下15項目に照らして自己点検。**5項目以上 YES なら要リファクタ**。
 
@@ -286,15 +286,7 @@ ALL-CAPS ラベル, glow, shadcn 既定値
 ## 関連ノート
 
 ### エージェント
-- [[agents/04_designer/CLAUDE|04_designer]] — デザイン担当エージェント（このナレッジの主要読者）
-- [[agents/07_frontend/CLAUDE|07_frontend]] — フロントエンド実装担当
-
-### スキル
-- [[design-standards/SKILL|design-standards]] — AI制作回避チェックリスト・ベンチマーク基準
-- [[design-craft/SKILL|design-craft]] — プロ品質UIテクニック集（タイポ・レイアウト・CSS）
-- [[brand-guide/SKILL|brand-guide]] — カラー・タイポグラフィ・デザイントークン定義
-- [[a11y-check/SKILL|a11y-check]] — WCAG 2.1 AA コントラスト比チェック
-- [[css-layout/SKILL|css-layout]] — CSS Grid/Flexbox レイアウト設計
+- [[agents/04_web-ui/CLAUDE]] — Web UI（デザイン＋フロントエンド）担当
 
 ---
 

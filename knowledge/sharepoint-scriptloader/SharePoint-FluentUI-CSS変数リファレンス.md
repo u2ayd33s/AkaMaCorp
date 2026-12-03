@@ -2,8 +2,7 @@
 date: 2026-04-30
 tags:
   - agent/sharepoint
-  - agent/designer
-  - agent/frontend
+  - agent/web-ui
   - type/📚reference
   - project/sharepoint
 ---
@@ -299,8 +298,7 @@ SharePoint が独自定義するセマンティック変数。SPFx / sp-html-vie
 ## 関連
 
 - [[agents/05_sharepoint/CLAUDE]]
-- [[agents/07_frontend/CLAUDE]]
-- [[agents/04_designer/CLAUDE]]
+- [[agents/04_web-ui/CLAUDE]]
 - [[2026-04-30_SharePoint-sp-html-viewer]]
 - [[agents/05_sharepoint/skills/xsp-script-loader]]
 - [[agents/05_sharepoint/skills/spfx-component]]

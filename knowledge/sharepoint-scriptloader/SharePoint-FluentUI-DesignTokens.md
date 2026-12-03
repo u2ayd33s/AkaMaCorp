@@ -2,8 +2,7 @@
 date: 2026-04-30
 tags:
   - agent/sharepoint
-  - agent/designer
-  - agent/frontend
+  - agent/web-ui
   - type/📚reference
   - type/💡insight
   - project/sharepoint
@@ -301,8 +300,7 @@ SharePoint カスタマイズで Fluent UI と整合させる際のチェック:
 - [[2026-04-24_SharePointで403が返る原因]]（あれば）
 - AkaMaCorp `agents/05_sharepoint/skills/xsp-script-loader/` — JS/CSS 注入の実装スキル
 - AkaMaCorp `agents/05_sharepoint/skills/sp-html-viewer/` — HTML 配信パターン
-- AkaMaCorp `agents/04_designer/skills/brand-guide/` — デザイントークン全般
-- AkaMaCorp `agents/04_designer/skills/design-handoff/` — 開発向け仕様書
+- AkaMaCorp `agents/04_web-ui/CLAUDE.md` — Web UI 担当（SharePoint で作るときの注意・使うスキル）
 
 ---
 

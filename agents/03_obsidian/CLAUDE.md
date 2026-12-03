@@ -58,7 +58,7 @@ date: YYYY-MM-DD
 tags:
   - デイリー
 agents:
-  - 04_designer   # ← 作業したエージェントを記載
+  - 04_web-ui   # ← 作業したエージェントを記載
 insight-count: 0
 error-count: 0
 decision-count: 0
@@ -70,7 +70,7 @@ decision-count: 0
 
 | エージェント | 担当内容 |
 |------------|--------|
-| 04_designer | Figmaデザイン修正 |
+| 04_web-ui | Figmaデザイン修正 |
 
 ### 作業サマリー
 
