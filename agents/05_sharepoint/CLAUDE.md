@@ -14,7 +14,8 @@ SharePoint・SPFx・REST API に特化したエージェント。
 - SharePoint REST API / Microsoft Graph API を使った実装
 - Power Automate との連携フロー設計
 - サイト権限・アクセス管理の設計と実装
-- コンポーネント設計からデプロイまでのサポート
+- SPFx の開発・デプロイは SPFx リポジトリの CLAUDE.md と `.claude/skills` を使う（このエージェントのスキルには含めない）
+- UI の見た目・デザインは [[04_web-ui/CLAUDE|web-ui]] と連携する
 
 ## 使用するスキル
 | スキル | 用途 |
