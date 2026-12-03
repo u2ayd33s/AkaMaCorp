@@ -1,9 +1,12 @@
 ---
-name: SitePages__xspNewsPageSwitchTabs-v2 実装内容
-description: SharePointのサイトのページをカテゴリタブ・検索・タイル/リスト表示で一覧表示するScript Loaderスクリプトの実装詳細
-type: project
-originSessionId: 1116c846-505a-4a24-bb90-0453cca298f9
+date: 2026-05-01
+tags: [sharepoint, scriptloader, news]
 ---
+
+# SitePages__xspNewsPageSwitchTabs-v2 実装内容
+
+SharePoint のサイトのページをカテゴリタブ・検索・タイル/リスト表示で一覧表示する Script Loader スクリプトの実装詳細。
+
 ## ファイル
 `src/SitePages__xspNewsPageSwitchTabs-v2.js`
 

@@ -3,8 +3,8 @@ date: 2026-03-19
 type: 💡インサイト
 title: 育成優先型開発のエクスペリエンス層の必要性
 tags: [💡インサイト, nfd, memory-layer]
-status: 保留中
-crystallization-target: secretary CLAUDE.md にメモリ記録義務を追加
+status: 不要
+crystallization-target: （2026-12-03 に方針変更。secretary は廃止、日報も必須でなくした。気づき自体は knowledge/ と memory/ の運用に反映済み）
 ---
 
 ## 気づき

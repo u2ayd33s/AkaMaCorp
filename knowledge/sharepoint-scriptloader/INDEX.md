@@ -29,6 +29,7 @@ xsp-script-loader (v1.5.0.0) 用 JS/CSS スクリプト管理リポジトリの�
 | [[SharePoint_SearchAPI_調査まとめ]] | 📚reference | Search API・検索スキーマ・インデックスの調査まとめ |
 | [sharepoint-search-api-notes.html](sharepoint-search-api-notes.html) | 📖how-to | Search REST API でニュース取得・カテゴリ絞り込みをした全記録 |
 | [[highlighted-content-web-part]] | 📚reference | 注目コンテンツ Web パーツの高度な設定（Microsoft Learn 由来） |
+| [[xspNewsPageSwitchTabs-v2]] | 📖how-to | ニュース一覧（カテゴリタブ・検索・タイル/リスト）スクリプトの実装詳細 |
 
 ## CSP（Content Security Policy）
 
