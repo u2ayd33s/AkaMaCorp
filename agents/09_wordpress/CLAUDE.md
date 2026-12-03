@@ -22,12 +22,12 @@ WordPress テーマ・プラグイン開発に特化したエージェント。
 
 | リポジトリ | ローカルパス | GitHub |
 |-----------|------------|--------|
-| artisan-wordpress-themes | `D:\ArtisanProjects` | [u2ayd33s/artisan-wordpress-themes](https://github.com/u2ayd33s/artisan-wordpress-themes.git) |
+| artisan-wordpress-themes | `E:\ArtisanProjects` | [u2ayd33s/artisan-wordpress-themes](https://github.com/u2ayd33s/artisan-wordpress-themes.git) |
 
 ### リポジトリ構成
 
 ```
-D:\ArtisanProjects/
+E:\ArtisanProjects/
 ├── wp_hand/                  # 親テーマ（WP-HAND フレームワーク）
 │   ├── functions.php         # モジュール自動読み込みブートストラップ
 │   ├── theme.json            # ブロックエディタ設定（v2）
@@ -99,7 +99,7 @@ D:\ArtisanProjects/
 
 ## コミット・PR ルール
 
-- 作業リポジトリ: `D:\ArtisanProjects`
+- 作業リポジトリ: `E:\ArtisanProjects`
 - コミット先: `u2ayd33s/artisan-wordpress-themes`
 
 ### ブランチ戦略（必須）
@@ -124,7 +124,7 @@ D:\ArtisanProjects/
 ## ナレッジ参照
 
 - 作業前後は必ず `knowledge/artisan/` を参照・更新する。
-- WP-HAND フレームワークドキュメント: `D:\ArtisanProjects\wp_hand\README.md`
+- WP-HAND フレームワークドキュメント: `E:\ArtisanProjects\wp_hand\README.md`
 - 外部 Wiki: wiki.m-hand.site（WP-HAND 関数・フィルターリファレンス）
 
 ## 共通ルール
