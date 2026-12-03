@@ -16,10 +16,9 @@ AkaMaCorp は **ナレッジベース（knowledge/）＋領域別の役割メモ
 | 05 | [[05_sharepoint/CLAUDE\|sharepoint]] | SharePoint・ScriptLoader・REST API |
 | 06 | spfx | （SPFx リポジトリの CLAUDE.md と .claude/skills へ移動済み） |
 | 07 | [[07_frontend/CLAUDE\|frontend]] | HTML/CSS/JS・QA |
-| 08 | [[08_discrepancy-check/CLAUDE\|discrepancy-check]] | Excel/Figma差分チェック |
 | 09 | [[09_wordpress/CLAUDE\|wordpress]] | WordPress テーマ・プラグイン |
 
-（01 秘書・02 レビュワーは 2026-12-03 に廃止。運用フロー SPRINT-FLOW も廃止。履歴は git に残る）
+（01 秘書・02 レビュワー・08 差分チェックは 2026-12-03 に廃止。運用フロー SPRINT-FLOW も廃止。履歴は git に残る）
 
 ## knowledge/ の使い方
 

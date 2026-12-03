@@ -16,10 +16,9 @@ tags: [index, agents]
 | 05 | [[05_sharepoint/CLAUDE\|sharepoint]] | SharePoint・ScriptLoader・REST API |
 | 06 | spfx | （SPFx リポジトリの CLAUDE.md と .claude/skills へ移動済み） |
 | 07 | [[07_frontend/CLAUDE\|frontend]] | HTML/CSS/JS・QA |
-| 08 | [[08_discrepancy-check/CLAUDE\|discrepancy-check]] | Excel/Figma 差分チェック |
 | 09 | [[09_wordpress/CLAUDE\|wordpress]] | WordPress テーマ・プラグイン |
 
-（番号 01・02 は廃止した秘書・レビュワー。欠番のまま詰めない）
+（番号 01・02・08 は廃止した秘書・レビュワー・差分チェック。欠番のまま詰めない）
 
 ## 共通ルール
 

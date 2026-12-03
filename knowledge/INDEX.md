@@ -32,8 +32,8 @@ knowledge/
 |---------|-------------|----------------|-------|
 | [[SPFx/INDEX\|SPFx/]] | `MyCorp/SPFx` | SPFx リポジトリ | [[SPFx/INDEX]] |
 | [[sharepoint-scriptloader/INDEX\|sharepoint-scriptloader/]] | `MyCorp/sharepoint-scriptloader` | 05_sharepoint | [[sharepoint-scriptloader/INDEX]] |
-| [[chofu-station-signage/INDEX\|chofu-station-signage/]] | `DiscrepancyCheck` | 08_discrepancy-check | [[chofu-station-signage/INDEX]] |
-| [[toyota-city-signage/INDEX\|toyota-city-signage/]] | `DiscrepancyCheck` | 08_discrepancy-check | [[toyota-city-signage/INDEX]] |
+| [[chofu-station-signage/INDEX\|chofu-station-signage/]] | `DiscrepancyCheck` | （廃止） | [[chofu-station-signage/INDEX]] |
+| [[toyota-city-signage/INDEX\|toyota-city-signage/]] | `DiscrepancyCheck` | （廃止） | [[toyota-city-signage/INDEX]] |
 
 ---
 

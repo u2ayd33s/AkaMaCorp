@@ -6,7 +6,7 @@
 
 ```
 AkaMaCorp/
-├── agents/        ← 領域別の役割メモ＋スキル（03〜09。01・02 は廃止）
+├── agents/        ← 領域別の役割メモ＋スキル（03〜07・09。01・02・06・08 は廃止または移動）
 │   └── index.md   ← 一覧と共通ルール
 ├── knowledge/     ← 案件・技術ごとのナレッジ（INDEX.md → errors.md → workflow.md）
 ├── memory/        ← 知見の置き場（insights / errors。日報は必要なときだけ）
@@ -23,7 +23,6 @@ AkaMaCorp/
 | 05 | sharepoint | SharePoint・ScriptLoader・REST API・Power Automate |
 | 06 | spfx | （SPFx リポジトリへ移動） |
 | 07 | frontend | HTML/CSS/JS・アクセシビリティ・QA |
-| 08 | discrepancy-check | Excel/Figma 差分チェック |
 | 09 | wordpress | WordPress テーマ・プラグイン |
 
 ## 変更するとき
