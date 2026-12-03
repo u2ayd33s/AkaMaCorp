@@ -6,7 +6,7 @@
 
 ```
 AkaMaCorp/
-├── agents/        ← 領域別の役割メモ＋スキル（03〜07・09。01・02・06・08 は廃止または移動）
+├── agents/        ← 領域別の役割メモ＋スキル（03・04・05・09。01・02・06・07・08 は廃止・統合・移動）
 │   └── index.md   ← 一覧と共通ルール
 ├── knowledge/     ← 案件・技術ごとのナレッジ（INDEX.md → errors.md → workflow.md）
 ├── memory/        ← 知見の置き場（insights / errors。日報は必要なときだけ）
@@ -19,10 +19,9 @@ AkaMaCorp/
 | # | 名前 | 領域 |
 |---|------|------|
 | 03 | obsidian | Vault・ナレッジ管理 |
-| 04 | designer | Web UI/UX・Figma（Awwwards / Apple HIG / Material 3 を基準） |
+| 04 | web-ui | Web UI（デザイン＋フロントエンド）。全体スキルを使う |
 | 05 | sharepoint | SharePoint・ScriptLoader・REST API・Power Automate |
 | 06 | spfx | （SPFx リポジトリへ移動） |
-| 07 | frontend | HTML/CSS/JS・アクセシビリティ・QA |
 | 09 | wordpress | WordPress テーマ・プラグイン |
 
 ## 変更するとき

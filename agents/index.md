@@ -12,13 +12,12 @@ tags: [index, agents]
 | # | エージェント | 領域 |
 |---|------------|------|
 | 03 | [[03_obsidian/CLAUDE\|obsidian]] | Vault・ナレッジ管理 |
-| 04 | [[04_designer/CLAUDE\|designer]] | Web UI/UX・Figma |
+| 04 | [[04_web-ui/CLAUDE\|web-ui]] | Web UI（デザイン＋フロントエンド）。スキルは全体スキルを使う |
 | 05 | [[05_sharepoint/CLAUDE\|sharepoint]] | SharePoint・ScriptLoader・REST API |
 | 06 | spfx | （SPFx リポジトリの CLAUDE.md と .claude/skills へ移動済み） |
-| 07 | [[07_frontend/CLAUDE\|frontend]] | HTML/CSS/JS・QA |
 | 09 | [[09_wordpress/CLAUDE\|wordpress]] | WordPress テーマ・プラグイン |
 
-（番号 01・02・08 は廃止した秘書・レビュワー・差分チェック。欠番のまま詰めない）
+（番号 01・02・07・08 は廃止・統合。06 は SPFx リポジトリへ移動。欠番のまま詰めない）
 
 ## 共通ルール
 
