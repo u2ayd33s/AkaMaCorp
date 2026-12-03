@@ -1,5 +1,5 @@
 ---
-updated: 2026-05-16
+updated: 2026-12-03
 ---
 
 # knowledge — ナレッジハブ
@@ -20,8 +20,9 @@ knowledge/
 ├── notes/                      ← プロジェクト横断ナレッジ（詳細 → [[notes/README]]）
 ├── SPFx/                       ← SPFx 開発ナレッジ
 ├── sharepoint-scriptloader/    ← ScriptLoader JS/CSS スクリプト管理
-├── chofu-station-signage/      ← 調布駅サイネージ差分チェック
-└── toyota-city-signage/        ← 豊田市サイネージ差分チェック
+├── artisan/                    ← WordPress テーマ www.artisan.jp.net
+├── chofu-station-signage/      ← 調布駅サイネージ差分チェック（保存のみ）
+└── toyota-city-signage/        ← 豊田市サイネージ差分チェック（保存のみ）
 ```
 
 ---
@@ -32,6 +33,7 @@ knowledge/
 |---------|-------------|----------------|-------|
 | [[SPFx/INDEX\|SPFx/]] | `MyCorp/SPFx` | SPFx リポジトリ | [[SPFx/INDEX]] |
 | [[sharepoint-scriptloader/INDEX\|sharepoint-scriptloader/]] | `MyCorp/sharepoint-scriptloader` | 05_sharepoint | [[sharepoint-scriptloader/INDEX]] |
+| [[artisan/INDEX\|artisan/]] | `u2ayd33s/artisan` | 09_wordpress | [[artisan/INDEX]] |
 | [[chofu-station-signage/INDEX\|chofu-station-signage/]] | `DiscrepancyCheck` | （廃止） | [[chofu-station-signage/INDEX]] |
 | [[toyota-city-signage/INDEX\|toyota-city-signage/]] | `DiscrepancyCheck` | （廃止） | [[toyota-city-signage/INDEX]] |
 
