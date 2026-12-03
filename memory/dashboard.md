@@ -51,22 +51,13 @@ SORT date DESC
 ## デイリーログ一覧
 
 ```dataview
-TABLE insight-count AS "インサイト数", error-count AS "エラー数", decision-count AS "決断数", agents AS "担当エージェント"
+TABLE agents AS "担当エージェント"
 FROM "memory/daily"
 SORT file.name DESC
 ```
 
 ---
 
-## 結晶化チェックポイント
-
-```dataview
-TABLE file.mtime AS "実施日"
-FROM "memory/crystallization"
-SORT file.name DESC
-```
-
----
 
 ## エージェント一覧
 
