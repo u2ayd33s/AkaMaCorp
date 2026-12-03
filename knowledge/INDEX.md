@@ -33,7 +33,7 @@ knowledge/
 |---------|-------------|----------------|-------|
 | [[SPFx/INDEX\|SPFx/]] | `MyCorp/SPFx` | SPFx リポジトリ | [[SPFx/INDEX]] |
 | [[sharepoint-scriptloader/INDEX\|sharepoint-scriptloader/]] | `MyCorp/sharepoint-scriptloader` | 05_sharepoint | [[sharepoint-scriptloader/INDEX]] |
-| [[artisan/INDEX|artisan/]] | `u2ayd33s/artisan` | 09_wordpress | [[artisan/INDEX]] |
+| [[artisan/INDEX\|artisan/]] | `u2ayd33s/artisan` | 09_wordpress | [[artisan/INDEX]] |
 | [[chofu-station-signage/INDEX\|chofu-station-signage/]] | `DiscrepancyCheck` | （廃止） | [[chofu-station-signage/INDEX]] |
 | [[toyota-city-signage/INDEX\|toyota-city-signage/]] | `DiscrepancyCheck` | （廃止） | [[toyota-city-signage/INDEX]] |
 
