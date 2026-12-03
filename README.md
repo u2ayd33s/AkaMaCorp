@@ -23,7 +23,6 @@ AkaMaCorp/
 | 05 | sharepoint | SharePoint・ScriptLoader・REST API・Power Automate |
 | 06 | spfx | （SPFx リポジトリへ移動） |
 | 07 | frontend | HTML/CSS/JS・アクセシビリティ・QA |
-| 08 | discrepancy-check | Excel/Figma 差分チェック |
 | 09 | wordpress | WordPress テーマ・プラグイン |
 
 ## 変更するとき

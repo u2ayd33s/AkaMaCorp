@@ -16,7 +16,7 @@ ExcelデータとFigmaデザインの差分を自動チェックするプロジ�
 | リポジトリ | `u2ayd33s/DiscrepancyCheck` |
 | データパス | `DiscrepancyCheck/projects/chofu-station-signage/` |
 | Figma fileKey | `zCjchuHb9Aw3v1gXsHzV0i` |
-| 担当エージェント | [[08_discrepancy-check/CLAUDE\|08_discrepancy-check]] |
+| 担当エージェント | なし（08 は廃止。ナレッジのみ保存） |\|08_discrepancy-check]] |
 
 ## チェック対象項目
 
