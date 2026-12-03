@@ -30,7 +30,7 @@ knowledge/
 
 | フォルダ | 対象リポジトリ | 担当エージェント | INDEX |
 |---------|-------------|----------------|-------|
-| [[SPFx/INDEX\|SPFx/]] | `MyCorp/SPFx` | 06_SPFx | [[SPFx/INDEX]] |
+| [[SPFx/INDEX\|SPFx/]] | `MyCorp/SPFx` | SPFx リポジトリ | [[SPFx/INDEX]] |
 | [[sharepoint-scriptloader/INDEX\|sharepoint-scriptloader/]] | `MyCorp/sharepoint-scriptloader` | 05_sharepoint | [[sharepoint-scriptloader/INDEX]] |
 | [[chofu-station-signage/INDEX\|chofu-station-signage/]] | `DiscrepancyCheck` | 08_discrepancy-check | [[chofu-station-signage/INDEX]] |
 | [[toyota-city-signage/INDEX\|toyota-city-signage/]] | `DiscrepancyCheck` | 08_discrepancy-check | [[toyota-city-signage/INDEX]] |
