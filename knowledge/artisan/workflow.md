@@ -1,6 +1,6 @@
 ---
 tags: [knowledge, artisan, workflow]
-updated: 2026-08-31
+updated: 2026-12-03
 ---
 
 # artisan 開発ワークフロー
@@ -9,9 +9,9 @@ updated: 2026-08-31
 
 | 項目 | 値 |
 |------|-----|
-| ローカル環境 | `D:\2026artisan\` |
-| テーマパス | `app\public\wp-content\themes\www.artisan.jp.net` |
-| GitHub | `u2ayd33s/artisan` |
+| ローカル環境 | `E:\ArtisanProjects\` |
+| テーマパス | `www.artisan.jp.net`（子テーマ。親は `wp_hand`） |
+| GitHub | `u2ayd33s/artisan-wordpress-themes` |
 
 ## ブランチ戦略
 
@@ -28,7 +28,7 @@ main
 2. 実装・テスト（ローカル WordPress で確認）
 3. `git add <file>` で個別ステージング（`git add -A` 禁止）
 4. `git diff --cached` で内容確認
-5. コミット → `u2ayd33s/artisan` に PR
+5. コミット → `u2ayd33s/artisan-wordpress-themes` に PR
 
 ## コミットメッセージ規約
 
@@ -43,7 +43,7 @@ style: CSS/デザイン変更の概要
 ## よく使うコマンド
 
 ```bash
-cd "D:/2026artisan/app/public/wp-content/themes/www.artisan.jp.net"
+cd "E:/ArtisanProjects/www.artisan.jp.net"
 git status
 git log --oneline -10
 ```

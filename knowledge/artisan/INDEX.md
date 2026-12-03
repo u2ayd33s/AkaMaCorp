@@ -1,6 +1,6 @@
 ---
 tags: [knowledge, artisan, wordpress, theme]
-updated: 2026-08-31
+updated: 2026-12-03
 ---
 
 # artisan ナレッジ INDEX
@@ -11,8 +11,8 @@ WordPress テーマ `www.artisan.jp.net` に関する知識集。
 
 | 項目 | 値 |
 |------|-----|
-| GitHub | [u2ayd33s/artisan](https://github.com/u2ayd33s/artisan) |
-| ローカルパス | `D:\2026artisan\app\public\wp-content\themes\www.artisan.jp.net` |
+| GitHub | [u2ayd33s/artisan-wordpress-themes](https://github.com/u2ayd33s/artisan-wordpress-themes) |
+| ローカルパス | `E:\ArtisanProjects\www.artisan.jp.net`（子テーマ。親は `wp_hand`） |
 | 担当エージェント | [[agents/09_wordpress/CLAUDE\|WordPress Agent]] |
 
 ## ファイル一覧
