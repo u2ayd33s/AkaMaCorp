@@ -101,6 +101,8 @@ SharePoint のグローバルスタイルと競合しないよう、独自プレ
 
 ### 2. CSS カスタムプロパティでデザイントークンを管理
 
+> 色の値は、サイトのテーマに追従させたいときは Fluent UI の CSS 変数（`--colorBrandBackground` など。[[knowledge/SPFx/sharepoint-theme-color-palette]]）を使う。下の固定値は、テーマの変数が届かない単独の HTML 用の既定値（Fluent 既定色）。値は `:root` の1か所だけに書き、各ルールには直接書かない。
+
 ```css
 :root {
   /* ブランドカラー */
@@ -303,8 +305,16 @@ function showError(message) {
 ### ボタン
 
 ```html
-<button class="mc-btn mc-btn--primary" onclick="handleClick()">送信</button>
-<button class="mc-btn mc-btn--secondary" onclick="handleCancel()">キャンセル</button>
+<button class="mc-btn mc-btn--primary" id="mc-submit">送信</button>
+<button class="mc-btn mc-btn--secondary" id="mc-cancel">キャンセル</button>
+```
+
+```javascript
+// onclick="..." などのインライン属性は CSP でブロックされるため、イベントは JS 側で付ける
+document.addEventListener('DOMContentLoaded', function() {
+  document.getElementById('mc-submit').addEventListener('click', handleClick);
+  document.getElementById('mc-cancel').addEventListener('click', handleCancel);
+});
 ```
 
 ```css
@@ -367,6 +377,7 @@ function log(...args) { if (DEBUG) console.log('[mc]', ...args); }
 - [ ] CSS カスタムプロパティでデザイントークンを管理している
 - [ ] `height: 100vh` を埋め込みモードで使っていない
 - [ ] JS は `DOMContentLoaded` でラップしている
+- [ ] インラインの `onclick=` などを使わず、`addEventListener` で付けている（CSP 対策）
 - [ ] エラーハンドリングが実装されている
 - [ ] ローカルブラウザで動作確認済み
 - [ ] SharePoint REST API のサイトパスが正しい

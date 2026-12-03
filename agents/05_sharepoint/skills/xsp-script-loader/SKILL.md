@@ -48,7 +48,7 @@ SharePoint サイト
 | Component ID | `fb680a2e-77cf-44c5-804a-ca2fa3764e9d` |
 | Product ID | `3bef2208-7908-4438-b70e-cebeba7219d1` |
 | デプロイ方式 | テナント全体展開（SkipFeatureDeployment: true） |
-| パッケージ | `agents/sharepoint/xsp-script-loader/` |
+| パッケージ | `sharepoint-scriptloader/sppkg/`（sharepoint-scriptloader リポジトリ） |
 
 ---
 
