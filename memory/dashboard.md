@@ -4,7 +4,7 @@ tags: [dashboard]
 
 # AkaMaCorp ナレッジダッシュボード
 
-[[CLAUDE|← Vault トップ]] | [[agents/index|エージェント一覧]] | [[agent-registry|レジストリ]] | [[SPRINT-FLOW|スプリントフロー]]
+[[CLAUDE|← Vault トップ]] | [[agents/index|エージェント一覧]]
 
 ---
 

@@ -18,7 +18,6 @@ decision-count: 0
 🔮 パターン  — 繰り返し見られる行動・要求パターン
 
 担当エージェント（agentsフィールドに記載）:
-01_secretary / 02_reviewer / 03_designer / 04_sharepoint / 05_frontend / 06_discrepancy-check
 -->
 
 ### 担当エージェント

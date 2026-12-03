@@ -5,21 +5,21 @@ tags: [vault, claude-code-context]
 # AkaMaCorp Vault — Claude Code コンテキスト
 
 ## このVaultについて
-AkaMaCorp は NFD（育成優先型開発）に基づくAIエージェント組織 + ナレッジベース。
-Obsidian Vault として管理し、Claude Code で編集する。
-全体フロー: [[SPRINT-FLOW]] / 全エージェント: [[agent-registry]]
+AkaMaCorp は **ナレッジベース（knowledge/）＋領域別の役割メモ（agents/）** を Obsidian Vault として管理し、Claude Code で編集する。
+エージェント一覧・共通ルール: [[agents/index]]
 
 ## エージェント構成
 | # | エージェント | 役割 |
 |---|------------|------|
-| 01 | [[01_secretary/CLAUDE\|secretary]] | オーケストレーター・知識結晶化 |
-| 02 | [[02_reviewer/CLAUDE\|reviewer]] | PRレビュー・マージ管理 |
 | 03 | [[03_obsidian/CLAUDE\|obsidian]] | Obsidian・ナレッジ管理 |
 | 04 | [[04_designer/CLAUDE\|designer]] | Web UI/UX・Figma |
 | 05 | [[05_sharepoint/CLAUDE\|sharepoint]] | SharePoint・ScriptLoader・REST API |
 | 06 | [[06_SPFx/CLAUDE\|spfx]] | SPFx Web パーツ・拡張機能・App Catalog |
 | 07 | [[07_frontend/CLAUDE\|frontend]] | HTML/CSS/JS・QA |
 | 08 | [[08_discrepancy-check/CLAUDE\|discrepancy-check]] | Excel/Figma差分チェック |
+| 09 | [[09_wordpress/CLAUDE\|wordpress]] | WordPress テーマ・プラグイン |
+
+（01 秘書・02 レビュワーは 2026-12-03 に廃止。運用フロー SPRINT-FLOW も廃止。履歴は git に残る）
 
 ## knowledge/ の使い方
 
@@ -39,18 +39,20 @@ Obsidian Vault として管理し、Claude Code で編集する。
 2. **作業中に新事象が発生**: メモしておく
 3. **作業終了後**: 新しい知見・エラー・ルール変更を該当ファイルに追記し `updated` 日付を更新する
 
-## memory/ の使い方
-- [[dashboard]] — ナレッジダッシュボード（INSIGHT/ERROR/デイリーログ一覧）
-- `memory/daily/YYYY-MM-DD.md` — 日次ログ（DECISION/INSIGHT/ERROR/PATTERN）
-- `memory/insights/` — 個別INSIGHTファイル
-- `memory/errors/` — 個別ERRORファイル
-- `memory/crystallization/` — 結晶化チェックポイント
-- `memory/templates/` — Obsidianテンプレート置き場
+## memory/ の使い方（縮小運用・2026-12-03〜）
+日報は**毎回は書かない**。次のときだけ書く:
+- 大きな設計判断をした / 同じ失敗を繰り返しそうなハマりどころを見つけた / 再利用できる手順ができた
+
+書き先:
+- 1件の知見・ハマり → `memory/insights/YYYY-MM-DD_タイトル.md`、`memory/errors/YYYY-MM-DD_タイトル.md`
+- 案件の手順・仕様・エラー集 → `knowledge/<プロジェクト>/`（こちらが本命）
+- その日のまとまった作業記録が要るときだけ `memory/daily/YYYY-MM-DD.md`
+- 過去の日報・結晶化記録は履歴として残す。[[dashboard]] は insights/errors の一覧
 
 ## Claude Code がやること
-- 作業後は `memory/daily/` に DECISION/INSIGHT/ERROR を記録する
-- 結晶化タイミング（月次 or 20件超）で `nfd-crystallize` スキルを実行
+- ナレッジに残す価値のある知見があったときだけ、上の書き先に記録する（毎回の日報は不要）
 - ノートのフロントマターは必ず `date`, `tags` を含める
+- コミット・PR は PR 1本にまとめる。日報のためだけの PR を作らない
 
 ## フォルダ構造ルール（複雑化防止）
 
@@ -97,7 +99,7 @@ MyCorp（DiscrepancyCheck）リポジトリに直接プッシュしない。
 |--------------|------|-----|
 | `feat/` | 新機能・ナレッジ追加 | `feat/add-spfx-knowledge` |
 | `fix/` | 修正 | `fix/daily-template` |
-| `docs/` | ドキュメント変更 | `docs/update-agent-registry` |
+| `docs/` | ドキュメント変更 | `docs/update-agents-index` |
 | `chore/` | 設定・雑務 | `chore/update-skills` |
 
 **手順:**

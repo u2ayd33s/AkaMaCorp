@@ -1,7 +1,7 @@
 ---
 tags: [agent, sharepoint, spfx, rest-api, scriptloader]
 role: SharePoint専門エージェント
-skills: [spfx-component, sp-rest-api, xsp-script-loader, ms-graph-api, power-automate-tips, sp-permissions, sp-html-viewer]
+skills: [sp-rest-api, xsp-script-loader, ms-graph-api, power-automate-tips, sp-permissions, sp-html-viewer]
 phase: [BUILD, QA]
 ---
 
@@ -19,7 +19,6 @@ SharePoint・SPFx・REST API に特化したエージェント。
 ## 使用するスキル
 | スキル | 用途 |
 |--------|------|
-| [[spfx-component/SKILL\|spfx-component]] | SPFx Web パーツ・拡張機能の雛形生成と開発 |
 | [[sp-rest-api/SKILL\|sp-rest-api]] | SharePoint REST API 呼び出しコードの生成 |
 | [[xsp-script-loader/SKILL\|xsp-script-loader]] | ページパスに対応した JS/CSS 自動注入によるカスタマイズ開発 |
 | [[ms-graph-api/SKILL\|ms-graph-api]] | Microsoft Graph API（ユーザー・Teams・カレンダー・OneDrive）実装 |
@@ -81,4 +80,4 @@ PnP PowerShell で、リスト・ライブラリの確認（読み取り）を�
 
 ## 共通ルール
 
-タイムアウト・中断ルールを含む全エージェント共通の運用ルールは [[SPRINT-FLOW]] の「全エージェント共通ルール」セクションを参照。
+タイムアウト・中断ルールを含む全エージェント共通の運用ルールは [[index]] の「共通ルール」を参照。
